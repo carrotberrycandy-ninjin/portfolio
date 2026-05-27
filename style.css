@@ -121,6 +121,43 @@ header {
     margin-bottom: 50px;
 }
 
+/* 卒アルWORKS専用 */
+.sotsuaru-item {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+
+    max-width: 900px;
+    margin: 80px auto;
+    padding: 20px;
+
+    background: rgba(255, 255, 255, 0.8);
+}
+
+.sotsuaru-image img {
+    width: 220px;
+    height: auto;
+    display: block;
+
+    transition: 0.3s;
+}
+
+.sotsuaru-image img:hover {
+    transform: scale(1.05);
+}
+
+.sotsuaru-text {
+    flex: 1;
+}
+
+.sotsuaru-text h4 {
+    margin-bottom: 15px;
+}
+
+.sotsuaru-text p {
+    line-height: 1.8;
+}
+
 .title {
     text-align: center;
     text-decoration: none;
@@ -258,6 +295,49 @@ span {
     margin-bottom: 16px;
 }
 
+/* 卒アルモーダル専用 */
+.sotsuaru-modal .modal-scroll {
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+/* タイトルと説明 */
+.sotsuaru-info {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 50px;
+    color: gray;
+    max-width: 900px;
+    margin: 0 auto 40px;
+}
+
+.sotsuaru-heading {
+    width: 250px;
+}
+
+.sotsuaru-heading h2 {
+    border-bottom: 2px solid #596b3b;
+    margin-bottom: 10px;
+}
+
+.sotsuaru-description {
+    flex: 1;
+}
+
+/* 画像 */
+.modal-gallery {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.modal-gallery img {
+    width: 60%;
+    max-width: 500px;
+    border-radius: 10px;
+}
 
 .about-section {
     padding: 60px 20px;
@@ -517,6 +597,29 @@ footer p {
         margin: 0 auto;
         background-color: rgba(255, 255, 255, 0.8);
 
+    }
+
+    .sotsuaru-item {
+        flex-direction: column;
+        text-align: center;
+        margin: 20px;
+    }
+
+    .sotsuaru-text {
+        text-align: left;
+    }
+
+    .sotsuaru-info {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .sotsuaru-heading {
+        width: 100%;
+    }
+
+    .modal-gallery img {
+        width: 100%;
     }
 
     .website-row {
